@@ -1,0 +1,21 @@
+age,bmi,goal,activity_level,weekly_workouts,sleep_hours,recommended_workout
+25,22.5,Fitness,Beginner,3,7,Mixed Training
+32,28.0,Fat Loss,Beginner,2,6,Low Impact Cardio
+40,31.2,Fat Loss,Intermediate,4,7,Low Impact Cardio
+22,24.0,Muscle Gain,Intermediate,4,7,Strength Training
+35,26.5,Muscle Gain,Advanced,5,6,Strength Training
+29,23.0,Fitness,Intermediate,3,7,Mixed Training
+45,29.5,Fat Loss,Beginner,2,6,Low Impact Cardio
+38,27.0,Muscle Gain,Intermediate,4,7,Strength Training
+30,24.5,Fitness,Beginner,2,7,Mixed Training
+50,32.0,Fat Loss,Beginner,1,6,Low Impact Cardio
+28,23.5,Fitness,Advanced,4,7,Mixed Training
+42,30.0,Fat Loss,Intermediate,3,6,Low Impact Cardio
+26,25.0,Muscle Gain,Beginner,3,7,Strength Training
+36,27.8,Fitness,Intermediate,4,7,Mixed Training
+48,31.5,Fat Loss,Beginner,2,6,Low Impact Cardio
+33,24.8,Muscle Gain,Advanced,5,7,Strength Training
+39,26.9,Fitness,Intermediate,3,7,Mixed Training
+55,33.2,Fat Loss,Beginner,1,6,Low Impact Cardio
+24,22.0,Fitness,Beginner,3,8,Mixed Training
+31,25.5,Muscle Gain,Intermediate,4,7,Strength Training
